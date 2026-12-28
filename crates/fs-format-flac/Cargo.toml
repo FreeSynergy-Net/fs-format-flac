@@ -1,0 +1,15 @@
+[package]
+name = "fs-format-flac"
+description = "FreeSynergy: the FLAC audio format (RFC 9639): the facts and tags of a hostile file, read with counted bounds, a foreign decoder wrapped"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+publish = ["freesynergy"]
+keywords = ["flac", "audio", "format"]
+categories = ["multimedia::audio", "parser-implementations"]
+
+[dependencies]
+flac-codec = "1.3.3"
